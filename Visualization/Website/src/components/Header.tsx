@@ -63,7 +63,7 @@ export default function Header() {
             <span className="text-xs md:text-sm text-subtext-clr/70 font-normal">
               Made by{' '}
               <a 
-                href="https://jasonindata.vercel.app" 
+                href="https://www.jasonindata.com" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="text-accent/80 hover:text-accent transition-colors duration-200 no-underline"
