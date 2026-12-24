@@ -1,8 +1,17 @@
-# The Search for a Second Earth
+<h1 align="center">The Search for a Second Earth</h1>
 
-An interactive web application for exploring and analyzing exoplanets that could potentially be habitable, Earth-like worlds. This project visualizes data from the NASA Exoplanet Archive and helps identify planets with characteristics similar to Earth across multiple habitability metrics.
+<p align="center">Exploring exoplanets with Earth-like characteristics.</p>
 
-## 🌍 Overview
+<p align="center">
+  <a href="https://secondearth.jasonindata.com"><b>Explore the planets</b></a> &nbsp;&middot;&nbsp;
+  <a href="https://secondearth.jasonindata.com/our-methods/"><b>Read the methods</b></a>
+</p>
+
+<a href="https://secondearth.jasonindata.com"><img src=".github/images/planets.jpg" width="100%" alt="The Search for a Second Earth"></a>
+
+An interactive look at NASA Exoplanet Archive data that scores each planet on how closely it matches Earth.
+
+## Overview
 
 This project provides a comprehensive platform for discovering and analyzing exoplanets using a scientific filtering approach based on key habitability factors:
 
@@ -13,7 +22,7 @@ This project provides a comprehensive platform for discovering and analyzing exo
 - **Stellar Effective Temperature** (3500–6500 K)
 - **Orbital Eccentricity** (< 0.2)
 
-## ✨ Features
+## Features
 
 ### Interactive Planet Explorer
 - **Radar/Spider Charts**: Visual comparison of planets to Earth across six key metrics
@@ -32,7 +41,7 @@ This project provides a comprehensive platform for discovering and analyzing exo
 - **Data Visualizations**: Histograms and charts showing the distribution of key variables
 - **Scientific Rationale**: Justification for each threshold and range
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -90,7 +99,7 @@ The application will be available at [http://localhost:3000](http://localhost:30
 - `npm run preview` - Run production server
 - `npm run typecheck` - TypeScript type checking
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 The-Search-for-a-Second-Earth/
@@ -115,7 +124,7 @@ The-Search-for-a-Second-Earth/
 └── package.json              # Root workspace configuration
 ```
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 - **Framework**: Next.js 14 (App Router)
 - **Language**: TypeScript
@@ -125,7 +134,7 @@ The-Search-for-a-Second-Earth/
 - **Data Processing**: PapaParse (CSV parsing)
 - **UI Components**: Custom components built with Tailwind CSS
 
-## 📊 Data Sources
+## Data Sources
 
 This project uses data from the [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/), specifically:
 
@@ -133,7 +142,7 @@ This project uses data from the [NASA Exoplanet Archive](https://exoplanetarchiv
 - Stellar properties (effective temperature, insolation)
 - Habitability metrics and classifications
 
-## 🎯 Key Metrics
+## Key Metrics
 
 The application evaluates planets based on six key metrics:
 
@@ -146,30 +155,30 @@ The application evaluates planets based on six key metrics:
 
 Each metric is normalized and compared to Earth's values to calculate a similarity score.
 
-## 📝 Pages
+## Pages
 
 - **Home** (`/`): Main dashboard with radar charts, density distribution, and featured planets
 - **Planets** (`/planets`): Interactive grid of all planets with search, filter, and synthesis capabilities
 - **Our Methods** (`/our-methods`): Detailed documentation of screening criteria and data visualizations
 
-## 👥 Contributors
+## Contributors
 
 - Jason
 - Aneesh
 - Josh
 - Vraj
 
-## 📄 License
+## License
 
 MIT License
 
-## 🔗 Additional Resources
+## Additional Resources
 
 - [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)
 - [Next.js Documentation](https://nextjs.org/docs)
 - [Plotly.js Documentation](https://plotly.com/javascript/)
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
@@ -177,7 +186,7 @@ MIT License
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## 📧 Contact
+## Contact
 
 For questions or inquiries, please open an issue on the repository.
 
