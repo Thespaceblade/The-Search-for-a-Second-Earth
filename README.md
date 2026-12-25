@@ -1,4 +1,10 @@
-<h1 align="center">The Search for a Second Earth</h1>
+<a href="https://secondearth.jasonindata.com">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset=".github/images/cover.jpg">
+    <source type="image/avif" srcset=".github/images/cover.avif">
+    <img src=".github/images/cover.webp" width="100%" alt="The Search for a Second Earth: real exoplanets, scored on how closely they match ours">
+  </picture>
+</a>
 
 <p align="center">Exploring exoplanets with Earth-like characteristics.</p>
 
